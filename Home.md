@@ -1,5 +1,9 @@
 ## Motivation 
+CCTV is used as evidence at various crime scenes. However, there are also loopholes in such CCTV systems.<br>
+Since the higher the pixel of the video, the more storage space is required, only images within a specified period are currently stored, and other images are deleted or low-pixel cctv is used. This problem causes a problem that even if an image is required later, it cannot be found, or even if there is an image, it is impossible to distinguish it due to a problem of image quality.<br>
+In addition, the current CCTV is directly explored by investigators. There is a problem that the quality of the search is poor due to the excessive number of cameras per person. 
 
+So we came up with a cctv system that can be auto-detected and can find a point of agreement between the pixel of the video and the efficiency of the storage space.
 
 ## Overview
 
