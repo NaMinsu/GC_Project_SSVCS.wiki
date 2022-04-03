@@ -1,7 +1,7 @@
-> Image Comparison
+## Image Comparison
 
-> Object Detection 
+## Object Detection 
 
-> Super Resolution 
+## Super Resolution 
 
-> Object Tracking 
+## Object Tracking 
