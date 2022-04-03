@@ -4,12 +4,16 @@ Since the higher the pixel of the video, the more storage space is required, onl
 In addition, the current CCTV is directly explored by investigators. There is a problem that the quality of the search is poor due to the excessive number of cameras per person. 
 
 So we came up with a cctv system that can be auto-detected and can find a point of agreement between the pixel of the video and the efficiency of the storage space.
-
+<br>
 ## Overview
 
+It is a project using Open cv, yolo, and image resolution.
+The main purpose of this project is to effectively store and read cctv images.
 
-## Key Contents
-
+The user inputs a CCTV image. <br>
+Through image comparison and object detecting, only the necessary parts are solidified.<br>
+It is also possible to detect necessary objects through object tracking.
+<br>
 
 ## System flow
 <img width="800" alt="스크린샷 2022-04-03 오전 9 33 55" src="https://user-images.githubusercontent.com/38221941/161406179-1d0369ee-3b9e-4f2c-89e2-6cf003f4cd51.png">
