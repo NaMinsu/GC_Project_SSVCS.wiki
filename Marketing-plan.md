@@ -15,6 +15,7 @@
 * Product Type: Software as a Service
 * Price Policy: Free (Open Source API)
 <br><br>
+
 # SWOT Analysis
 ## Strengths
 * Light to use
@@ -45,6 +46,8 @@
 * Due to the nature of our project, we target markets that improve image quality with small budgets and resources.
 ## Positioning
 * Unlike other products that focus on minimizing image-related equipment and network resources such as cameras and encoders directly involved in improving image quality, it also takes into account the efficiency of storage space.
+
+<br> <br> 
 
 # Business Model
 * Since it is a market with little change, I choose a way to sell and update the framework rather than a monthly subscription system.
