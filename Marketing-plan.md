@@ -38,13 +38,13 @@
 * New learning models may emerge.
 <br><br>
 
-## STP Analysis 
-* Segmentation 
->Among the CCTV image quality improvement program markets, the image quality improvement program market using artificial intelligence (AI) is the main market. The market can be divided into a market that requires improvement of high-performance image quality and a market that requires improvement of image quality with a small budget and resources.
-* Targeting
-> Due to the nature of our project, we target markets that improve image quality with small budgets and resources.
-* Positioning
-> Unlike other products that focus on minimizing image-related equipment and network resources such as cameras and encoders directly involved in improving image quality, it also takes into account the efficiency of storage space.
+# STP Analysis 
+## Segmentation 
+* Among the CCTV image quality improvement program markets, the image quality improvement program market using artificial intelligence (AI) is the main market. The market can be divided into a market that requires improvement of high-performance image quality and a market that requires improvement of image quality with a small budget and resources.
+## Targeting
+* Due to the nature of our project, we target markets that improve image quality with small budgets and resources.
+## Positioning
+* Unlike other products that focus on minimizing image-related equipment and network resources such as cameras and encoders directly involved in improving image quality, it also takes into account the efficiency of storage space.
 
 # Business Model
 
