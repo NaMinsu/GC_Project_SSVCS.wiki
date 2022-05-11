@@ -47,4 +47,6 @@
 * Unlike other products that focus on minimizing image-related equipment and network resources such as cameras and encoders directly involved in improving image quality, it also takes into account the efficiency of storage space.
 
 # Business Model
+* Since it is a market with little change, I choose a way to sell and update the framework rather than a monthly subscription system.
 
+* It sells to small unmanned stores or convenience stores that are expensive to use large-scale services
