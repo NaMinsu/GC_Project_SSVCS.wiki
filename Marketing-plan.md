@@ -31,7 +31,7 @@
 ## Opportunities 
 * Open source API disclosure makes it easier to appeal programs by increasing accessibility
 * Different because old videos can be checked.
-* A person-tracking agency (where CCTV is used only to view the same screen). The police or 
+* Can be used in person-tracking agency (where CCTV is used only to view the same screen)
 * Not a fast-changing market, but it's more likely to be used once settled
  
 ## Threats
